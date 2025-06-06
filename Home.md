@@ -17,3 +17,14 @@ At the end of each topic you should make sure you have a conversation with the m
 5. Docker - Create a Mysql container using Docker
 6. Database Access - Connect app to Mysql docker container
 7. User Interface - Flask
+
+
+## Extended Topics
+If you finish all of the above or if you are interested even after your week is complete below are some other important topics you may want to look into:
+
+* Properties files, environment variables and other approaches that avoid having sensitive information like passwords for database connections live in your code.
+* Internationalisation - How do we handle translation of UI text and different date and currency formats for global users.
+* SAST Tools like Sonarqube or Checkmarx
+* Automated CI pipelines and build tools to ensure your build process is automated and secure with appropriate quality gates in place like ensuring all your unit tests pass before building a release.
+* Serverless architecture
+* User authentication using an IDP such as Cognito or Okta rather than trying to write security code yourself
