@@ -1,8 +1,12 @@
-Welcome to the work-experience wiki!
+# Welcome to the work-experience wiki!
 
 Here you will find instructions on what to do for each step of the work experience tutorials which aim to introduce people to some important core concepts and tools used in enterprise software development.
 
-this project assumes the user will be using python on a windows laptop.
+This project assumes the user will be using python on a windows laptop.
+
+This project deliberately encourages the user to go and do research and reading at each stage as this is an important aspect of a developer role not just copying and pasting code examples blindly, however at any point if you get stuck just ask questions.
+
+At the end of each topic you should make sure you have a conversation with the mentor about what you have learned and what you have done to validate you have understood correctly before moving on.
 
 ## Topics To Cover
 
