@@ -28,3 +28,8 @@ If you finish all of the above or if you are interested even after your week is 
 * Automated CI pipelines and build tools to ensure your build process is automated and secure with appropriate quality gates in place like ensuring all your unit tests pass before building a release.
 * Serverless architecture
 * User authentication using an IDP such as Cognito or Okta rather than trying to write security code yourself
+* Documentation
+    * Technical API docks auto generation using tools like Swagger
+    * Supporting documentation either for team members or external customers to consume - look at markdown based doc sites like docusaurus.
+
+
