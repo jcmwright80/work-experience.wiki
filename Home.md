@@ -7,7 +7,7 @@ this project assumes the user will be using python on a windows laptop.
 ## Topics To Cover
 
 1. [Python install and dependency management overview](https://github.com/jcmwright80/work-experience/wiki/1.-Python-Install-and-Pip-dependency-management)
-2. Unit testing - Pytest
+2. [Unit testing - Pytest](https://github.com/jcmwright80/work-experience/wiki/Unit-Testing-with-PyTest)
 3. Code Coverage - Pycov
 4. Version Control - Git
 5. Docker - Create a Mysql container using Docker
