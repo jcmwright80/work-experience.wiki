@@ -16,7 +16,7 @@ At the end of each topic you should make sure you have a conversation with the m
 4. [Version Control - Git](https://github.com/jcmwright80/work-experience/wiki/4.-Version-Control-with-Git)
 5. [Docker - Create a Mysql container using Docker](https://github.com/jcmwright80/work-experience/wiki/5.-Docker-Basics)
 6. [Database Access - Connect app to Mysql docker container](https://github.com/jcmwright80/work-experience/wiki/6.-Database-Access)
-7. User Interface - Flask
+7. [User Interface - Flask](https://github.com/jcmwright80/work-experience/wiki/7.-User-Interface-%E2%80%90-Flask)
 
 
 ## Extended Topics
