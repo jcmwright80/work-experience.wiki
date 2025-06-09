@@ -22,6 +22,7 @@ At the end of each topic you should make sure you have a conversation with the m
 ## Extended Topics
 If you finish all of the above or if you are interested even after your week is complete below are some other important topics you may want to look into:
 
+* Enhanced CSS of UI using Bootstrap, Material Design or Tailwind css libraries
 * Properties files, environment variables and other approaches that avoid having sensitive information like passwords for database connections live in your code.
 * Internationalisation - How do we handle translation of UI text and different date and currency formats for global users.
 * SAST Tools like Sonarqube or Checkmarx
